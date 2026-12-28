@@ -29,7 +29,7 @@ Overall, this experience broadened my perspective on how AI can go beyond automa
 
 <h2>VIDEO</h2>
 
-<!-- Add your NALI 2026 video link here -->
+[<!-- Add your NALI 2026 video link here -->](https://youtu.be/dvpjvRV2NoE?si=etiAM5A1NAnkdDhF)
 
 <h2>PICTURES</h2>
 
