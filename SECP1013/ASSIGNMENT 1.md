@@ -1,6 +1,5 @@
 <div align="center">
 <img width="100" height="100" alt="UTM Logo" src="https://github.com/user-attachments/assets/4db99761-0ef6-433e-850d-0cde6f373909" />
-<img width="1080" height="810" alt="1793935548046" src="https://github.com/user-attachments/assets/8cd5bd58-e58d-4469-aea5-8d5b50febf03" />
 
 
 <h2>ASSIGNMENT 1 - INDUSTRY VISIT 1</h2>
