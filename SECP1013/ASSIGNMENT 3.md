@@ -34,36 +34,21 @@ Overall, the session gave me a better understanding of what to expect from the C
 
 <hr>
 
-<h2>NEWSLETTER</h2>
+<h2>POSTER</h2>
 
 <div align="center">
 
 <!-- Add your two-page newsletter images here -->
 
-<img width="500" src="PASTE-NEWSLETTER-PAGE-1-URL-HERE" alt="Newsletter Page 1" />
+<img width="480" height="720" alt="1798045278601" src="https://github.com/user-attachments/assets/c4ed6535-09ab-498f-a9e8-b5ab0a4619cb" />
 
-<br><br>
 
-<img width="500" src="PASTE-NEWSLETTER-PAGE-2-URL-HERE" alt="Newsletter Page 2" />
-
-</div>
-
-<hr>
-
-<h2>PICTURES</h2>
+<h2>NEWSLETTER</h2>
 
 <div align="center">
 
-<!-- Add your event pictures below -->
+<img width="724" height="1024" alt="1798045279244" src="https://github.com/user-attachments/assets/b4a50ade-4cd3-4e37-8545-6569b28f9be8" />
 
-<img width="300" src="PASTE-YOUR-PHOTO-1-URL-HERE" alt="Industry Talk Photo 1" />
-
-<br><br>
-
-<img width="300" src="PASTE-YOUR-PHOTO-2-URL-HERE" alt="Industry Talk Photo 2" />
-
-<br><br>
-
-<img width="300" src="PASTE-YOUR-PHOTO-3-URL-HERE" alt="Industry Talk Photo 3" />
+<img width="724" height="1024" alt="1798045278894" src="https://github.com/user-attachments/assets/21e2247c-2d9b-412a-af51-8fdd05a04a4f" />
 
 </div>
