@@ -37,10 +37,9 @@ Overall, it was a meaningful learning experience that encouraged me to think bey
 <h2>MY POSTER</h2>
 
 <div align="center">
-  <img width="800" height="1120" alt="1798034479230" src="https://github.com/user-attachments/assets/2a77161b-88f4-4213-b730-5837ea0d6995" />
  
   <img width="480" height="720" alt="1798034479151" src="https://github.com/user-attachments/assets/2a0d8b80-a6ed-4ddb-a238-721b9f9a81d7" />
-
+  <img width="800" height="1120" alt="1798034479230" src="https://github.com/user-attachments/assets/2a77161b-88f4-4213-b730-5837ea0d6995" />
 
 
 </div>
